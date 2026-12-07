@@ -1,6 +1,6 @@
 # Wax Loop
 
-[Version: 0.1.34](https://github.com/StoicDreams/WaxLoop)
+[Version: 0.1.35](https://github.com/StoicDreams/WaxLoop)
 
 [WebUI](https://github.com/StoicDreams/WebUI)
 
